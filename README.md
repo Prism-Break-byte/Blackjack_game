@@ -47,6 +47,7 @@ For reference, the game notes that with perfect play the house keeps about 0.5% 
 2. Open `index.html` in any browser
 
 No install or server needed. You can also use the live link once GitHub Pages is enabled.
+https://prism-break-byte.github.io/Blackjack_game/ 
 
 ## Tech
 
